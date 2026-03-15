@@ -11,12 +11,11 @@ const [haveInput, setHaveInput] = useState({
     expectedReturn:0,
     duration:0,
 })
-
-
-    function onChangeInput(inputIdentfier, newValue){ 
+console.log('Tomek');
+    function onChangeInput(inputIdentifier, newValue){
        setHaveInput(prev => ({ 
           ...prev, 
-          [inputIdentfier]: +newValue
+          [inputIdentifier]: +newValue
        }))
         
     }
